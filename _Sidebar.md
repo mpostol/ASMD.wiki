@@ -1,4 +1,5 @@
-* [[Description|Home]]
+* [[Description | Home#welcome-to-asmd-wiki]]
 * Edition
-  * [[Professional|ASMD Professional]]
   * [[Standard | ASMD Standard ]]
+  * [[Professional | ASMD Professional]]
+* [[Getting Started | Getting Started]]
