@@ -1,4 +1,4 @@
-* [[Home|Home]]
+* [[Description|Home]]
 * Edition
-  * [[Professional|ASMD Professional.md]]
+  * [[Professional|ASMD Professional]]
   * [[Standard | ASMD Standard ]]
