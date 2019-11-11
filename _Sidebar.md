@@ -1,2 +1,2 @@
-- [Home](home.md)
-- [ASMD](wiki/Address-Space-Model-Designer.md)
+- [[Home|home.md]]
+- [[ASMD|wiki/Address-Space-Model-Designer.md]]
