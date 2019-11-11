@@ -1,2 +1,4 @@
-- [[Home|Home]]
-- [[ASMD|Address-Space-Model-Designer]]
+* [[Home|Home]]
+* Edition
+  * [[Professional|ASMD Professional.md]]
+  * [[Standard | ASMD Standard ]]
