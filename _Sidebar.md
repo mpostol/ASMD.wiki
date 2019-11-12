@@ -4,3 +4,5 @@
   * [[Professional | ASMD Professional]]
 * [[Getting Started | Getting Started]]
 * [[User Interface | User Interface ]]
+* [[Sample Solution | Sample Solution ]]
+
