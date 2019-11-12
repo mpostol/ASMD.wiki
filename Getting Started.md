@@ -1,15 +1,14 @@
 ## Introduction
 
-This section describes the following steps that must be done in order to start working with OPC UA Address Space Model Designer:
+This section describes the following steps that must be done in order to start working with Address Space Model Designer:
 
-* Introduction to OPC UA Address Space Model Designer
-* Software installation and first launch
+* Introduction to Address Space Model Designer
 * Introduction to user interface
-* Information about sample solution, that is added to OPC UA Address Space Model Designer
+* Information about sample solution, that is added to Address Space Model Designer
 
-## Introduction to OPC UA Address Space Model Designer
+## Introduction to Address Space Model Designer
 
-OPC Unified Architecture (UA) is the next generation of OPC. One of its biggest improvements is a powerful Address Space and Information Model. To make the designing of the OPC UA Address Space Model easier, CAS introduces an Address Space Model Designer that is a powerful tool, which allows creating, displaying and editing of the OPC UA models that are compliant with the OPC UA Address Space standard.
+OPC Unified Architecture (UA) is the next generation of OPC. One of its biggest improvements is a powerful Address Space and Information Model. To make the designing of the Address Space Model easier, CAS introduced an Address Space Model Designer that is a powerful tool, which allows creating, displaying and editing of the OPC UA models that are compliant with the Address Space standard.
 
 There is no doubt that information technology and process control engineering have to be integrated to benefit from macro optimization and synergy effect. The only question is how to do this.
 
@@ -30,8 +29,10 @@ The main challenge of the project Address Space Model Designer is to bring toget
 
 * Documentation as a help collection containing linked topics recommended as a starting point to understand, design, develop and implement the Unified Architecture Address Space
 * Address Space Model Designer that is a user-friendly tool supporting all aspects of the model designing process
-* Documentation containing information about the OPC UA Address Space Model Designer tool
+* Documentation containing information about the Address Space Model Designer tool
 
 To make this tool as useful as possible, the definition of the created Address Space can be saved to the XML file compatible with the schema used by the UA Software Development Kit released by the OPC Foundation.
 
 Using the proposed approach you can learn how to develop, design a model, save it as XML and explore the created Address Space in the Unified Architecture environment in a couple of hours.
+
+The design, development and deployment of the OPC UA Information Model detailed description is covered by the document [Information Models Development](https://commsvr.gitbook.io/ooi/semantic-data-processing/informationmodelsdevelopment)

@@ -1,10 +1,10 @@
 ## Introduction
 
-OPC UA Address Space Model Designer Professional is a powerful, advanced tool, which contains all features of the Standard edition and also many new features such as visualization of the OPC Unified Architecture Information Model as 2D/3D view and OPC Unified Architecture Address Space as a browse view, creation of the OPC UA server configuration with data bindings and much more.
+Address Space Model Designer Professional is a powerful, advanced tool, which contains all features of the Standard edition and also many new features such as visualization of the OPC Unified Architecture Information Model as 2D/3D view and OPC Unified Architecture Address Space as a browse view, creation of the OPC UA server configuration with data bindings and much more.
 
 ## Visualization
 
-The OPC UA Address Space Model Designer Professional offers diverse views, flexible filtering and simulation functionalities to create a customized image of the model, best suited to the current tasks. These features not only increase the designing efficiency, but also improve robustness of the process by avoiding unexpected structural errors at the very early development stage.
+The Address Space Model Designer Professional offers diverse views, flexible filtering and simulation functionalities to create a customized image of the model, best suited to the current tasks. These features not only increase the designing efficiency, but also improve robustness of the process by avoiding unexpected structural errors at the very early development stage.
 
 The model can be visualized using the following modes:
 
@@ -18,7 +18,7 @@ In 2D - OPC UA graphical notation is used, in 3D views - the designer can use sc
 
 ## Interoperability without programming
 
-Architecture of the OPC UA Address Space Model Designer allows vendors of the UA servers to develop plug-ins providing a configuration editor. The editor is used to modify the general settings and define model nodes data-bindings with the real-time process. Advantages of this solution:
+Architecture of the Address Space Model Designer allows vendors of the UA servers to develop plug-ins providing a configuration editor. The editor is used to modify the general settings and define model nodes data-bindings with the real-time process. Advantages of this solution:
 
 - Simple configuration
 - No programming skills are required
@@ -26,7 +26,7 @@ Architecture of the OPC UA Address Space Model Designer allows vendors of the UA
 
 ## Import
 
-The OPC UA Address Space Model Designer Professional allows designers to import the whole address space from an OPC DA server and create a new OPC UA Information Model. This new model can be used to create an OPC UA Wrapper and quickly migrate from the OPC DA world to the OPC UA world. Importing OPC DA address space is a straightforward method of deploying OPC UA servers and could be used as a migration path between the technologies.
+The Address Space Model Designer Professional allows designers to import the whole address space from an OPC DA server and create a new OPC UA Information Model. This new model can be used to create an OPC UA Wrapper and quickly migrate from the OPC DA world to the OPC UA world. Importing OPC DA address space is a straightforward method of deploying OPC UA servers and could be used as a migration path between the technologies.
 
 ## Export
 
@@ -40,7 +40,7 @@ The Address Space Model Designer supports the custom built tool that may be used
 
 ## Features
 
-All OPC UA Address Space Model Designer Standard features:
+All Address Space Model Designer Standard features:
 
 - Model view 2D/3D visualization
 - Browse view 2D visualization

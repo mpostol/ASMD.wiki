@@ -4,20 +4,20 @@ Below is a description of a property grid with OPC UA server configuration:
 
 Description of the server configuration properties:
 
-1. Vendor specific extension of the default UA configuration. For CommServer UA this extension is called "CAS extension". This extension contains the configuration of server specific functions
+1. Vendor specific extension of the default UA configuration. For CommServer UA this extension is called `CAS extension`. This extension contains the configuration of server specific functions
 1. Configuration properties of the CommServer engine
 1. Location of the CommServer engine configuration file (the default name is DefaultConfig.xml)
 1. Status of the CommServer engine configuration file (e.g. Opened)
-1. Configuration properties of namespaces, *.uanodes and *.csv files containing the configuration of the nodes
+1. Configuration properties of namespaces, `*.uanodes` and `*.csv` files containing the configuration of the nodes
 1. Configuration of the data bindings for particular nodes
 1. Configuration properties of the OPC DA Client data source
-1. Location of the OPC DA Client data source configuration file (OPC Viewer session file, default name for the SampleSolution is DemoConfiguration.oses)
+1. Location of the OPC DA Client data source configuration file (OPC Viewer session file, default name for the `SampleSolution` is `DemoConfiguration.oses`)
 1. Status of the OPC DA Client data source configuration file (e.g. Opened)
 1. Configuration properties of the Simulator data source (random data generator)
 1. Descriptive name for the application (not necessarily unique)
 1. Type of the application. It might be Server, Client, ClientAndServer or DiscoveryServer
 1. Unique identifier for the application instance
-1. Mechanis, that validates the certificate
+1. Mechanism that validates the certificate
 1. Additional configuration for client applications
 1. Disabling / enabling of a high resolution clock
 1. Additional configuration for discovery servers applications

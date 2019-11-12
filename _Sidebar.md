@@ -1,7 +1,7 @@
-* [[Description | Home#welcome-to-asmd-wiki]]
+* [[ About | Home#welcome-to-asmd-wiki]]
 * Edition
-  * [[Standard | ASMD Standard ]]
-  * [[Professional | ASMD Professional]]
+  * [[Standard | ASMD Standard#introduction ]]
+  * [[Professional | ASMD Professional#Introduction]]
 * [[Getting Started | Getting Started]]
 * [[User Interface | User Interface ]]
 * [[Sample Solution | Sample Solution ]]
@@ -18,4 +18,3 @@
 * Model Build
 * Data binding
 * Customization
-
