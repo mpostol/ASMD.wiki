@@ -11,4 +11,4 @@ Below the UA server menu with a description is presented.
 1. Open ... - Open the currently existing configuration, saved as a .uasconfig file
 1. Save - Save the currently opened configuration in the currently chosen location
 1. Save As ... - Save the currently opened configuration in any location
-1. Edit ... - Open the editor of the current configuration. See more UA Server configuration
+1. Edit ... - Open the editor of the current configuration. See more [[ UA Server Configuration | UA Server Configuration ]]
