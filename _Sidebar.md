@@ -8,3 +8,4 @@
   * [[ How to open | How to open sample solution]]
 * Using ASMD
   * [[ Menu File | Using ASMD Menu File]]
+  * [[ Menu Edit | Using ASMD Menu Edit.md]]

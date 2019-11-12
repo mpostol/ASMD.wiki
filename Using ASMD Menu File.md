@@ -21,5 +21,3 @@
 1. Print - Prints the report based on the solution
 2. Recent Solutions – Gives an easy access to recently opened solutions
 3. Exit - Closes the application
-
-![Menu File\Export](https://github.com/mpostol/ASMD/wiki/_Media/MenuFileExport.jpg)
