@@ -16,4 +16,4 @@ By default, the sample solution is installed in the following folder:
 1. Open the `BoilerExampleSolution.uamdsl` file
 1. Click on the confirmation (Open) button
 
-![How to open a Sample Solution](https://github.com/mpostol/ASMD/wiki/_Media/ToOpenTheSampleSolution.jpg)
+![How to open a Sample Solution](https://github.com/mpostol/ASMD/wiki/_Media/To Open the Sample Solution.jpg)

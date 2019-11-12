@@ -14,9 +14,9 @@
    * To MAML - Exports (generates a report) the solution to a MAML document
    * To Graphics - Exports the solution as a graphical diagram
    * To… - Exports the solution to custom format
-   * Page Setup - Sets up the report page printing
-   * Print - Prints the report based on the solution
-   * Recent Solutions – Gives an easy access to recently opened solutions
-   * Exit - Closes the application
+1. Page Setup - Sets up the report page printing
+1. Print - Prints the report based on the solution
+2. Recent Solutions – Gives an easy access to recently opened solutions
+3. Exit - Closes the application
 
 ![Menu File\Export](https://github.com/mpostol/ASMD/wiki/_Media/MenuFileExport.jpg)
