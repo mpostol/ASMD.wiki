@@ -4,7 +4,7 @@ This section contains information about the Address Space Model Designer sample 
 
 ## Locating Sample Files
 
-By default, the sample solution is installed with the software. This solution contains a project of a boiler model. This model is described in the Boiler Model topic.
+By default, the sample solution is installed with the software. This solution contains a project of a boiler model. This model is described in the [Boiler Model topic][boiler].
 
 The default location for the sample solution is the following directory:
 
@@ -25,3 +25,9 @@ File | Content
 `DemoConfiguration/CAS.UAServer.DemoConfiguration.uasconfig` | A sample configuration file of CommServer UA. This file is created and edited by `CAS.UA.Server.ServerConfiguration.dll` - configuration editor.
 `DemoConfiguration/DefaultConfig.xml` |A sample CommServer configuration file. It can be edited by the Network Configuration application (part of CommServer package).
 `DemoConfiguration/DemoConfiguration.oses` |A sample OPC DA client configuration (compatible with `OPC Viewer` and `DataPorter` products)
+
+## See Also
+
+* [ReferenceApplication Producer - Boilers Set Simulator][boiler]
+
+[boiler]: https://commsvr.gitbook.io/ooi/reactive-communication/referenceapplication/simulator.boiler#informal-model-of-boiler
