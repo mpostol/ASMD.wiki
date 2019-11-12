@@ -10,3 +10,5 @@
   * [[ Menu File | Using ASMD Menu File]]
   * [[ Menu Edit | Using ASMD Menu Edit]]
   * [[ Menu View | Using ASMD Menu View]]
+  * [[ Menu UA Server | Using ASMD Menu UA Server]]
+  
