@@ -20,7 +20,9 @@
   * [[ Properly Panel| Using ASMD Propoerty Panel ]]
   * [[ Help Panel | Using ASMD Help Panel ]]
   * [[ Output Window| Using ASMD Output Window ]]
+  * [[ Node Class Indicator | Using ASMD Node class indicator ]]
 * Managing Solutions, Projects and Files
+* OPC UA Modeling
 * Model Build
 * Data binding
 * Customization
