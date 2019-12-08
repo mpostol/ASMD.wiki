@@ -11,11 +11,12 @@
   * [[ Menu Edit | Using ASMD Menu Edit ]]
   * [[ Menu View | Using ASMD Menu View ]]
   * [[ Menu UA Server | Using ASMD Menu UA Server ]]
-     * [[UA Server Configuration | UA Server Configuration ]]
+    * [[ UA Server Configuration | UA Server Configuration ]]
   * [[ Menu Tools | Using ASMD Menu Tools ]]
   * [[ Menu Help | Using ASMD Menu Help ]]
   * [[ Model tree| Using ASMD Model tree ]]
-  * [[ Browse View | Using ASMD Browse view]]
+  * [[ Browse View | Using ASMD Browse view ]]
+  * [[ Model 3D View | Using ASMD Model 3D View ]]
 * Managing Solutions, Projects and Files
 * Model Build
 * Data binding
