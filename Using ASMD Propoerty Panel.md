@@ -1,4 +1,4 @@
-## Propoerty panels
+## Property panels
 
 Every model node (excluding folder nodes) is configurable in the OPC UA Address Space Model Designer. Configuration of nodes properties can be done using property grids (Figure 1). This solution is similar to the solution in Microsoft Visual Studio.
 

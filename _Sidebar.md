@@ -17,8 +17,9 @@
   * [[ Model tree| Using ASMD Model tree ]]
   * [[ Browse View | Using ASMD Browse view ]]
   * [[ Model 3D View | Using ASMD Model 3D View ]]
-  * [[ Propoerty Panel| Using ASMD Propoerty Panel ]]
+  * [[ Properly Panel| Using ASMD Propoerty Panel ]]
   * [[ Help Panel | Using ASMD Help Panel ]]
+  * [[ Output Window| Using ASMD Output Window ]]
 * Managing Solutions, Projects and Files
 * Model Build
 * Data binding
