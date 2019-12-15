@@ -5,7 +5,6 @@
 * [[ Getting Started | Getting Started ]]
 * [[ User Interface | User Interface ]]
 * [[ Sample Solution | Sample Solution ]]
-  * [[ How to open | How to open sample solution ]]
 * Using ASMD
   * [[ Menu File | Using ASMD Menu File ]]
   * [[ Menu Edit | Using ASMD Menu Edit ]]

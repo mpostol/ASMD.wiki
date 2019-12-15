@@ -12,7 +12,14 @@ Selected examples are also published on the [ASMD releases page][REL]. The follo
   - `ADIExempleSolution` - a set of models to be used as an example of adopting companion standard models, i.e. [analyzer devices integration][ADI]
 - Now you may run the ASMD application and open the selected solution
 
-You can open the solution into ASMD in the following way: on the ASMD menu bar, choose `File>Open`, and then browse to the solution file location.
+You can open the solution into ASMD in the following way:
+
+1. Click on the main menu Open item
+1. Select the directory containing the sample solution
+1. Open the `BoilerExampleSolution.uamdsl` file
+1. Click on the confirmation (Open) button
+
+![How to open a Sample Solution](https://github.com/mpostol/ASMD/wiki/_Media/ToOpenSampleSolution.jpg)
 
 The files of the sample solution are listed in the following table.
 
