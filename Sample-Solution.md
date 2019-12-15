@@ -40,9 +40,11 @@ File | Content
 - [Information Models Development][IMD]
 - [ASMD releases page][REL]
 - [OPC 10020 - UA for Analyzer Devices (ADI), OPC Foundation Rel 1.1a, 2015][ADI]
+- [OPC UA Information Model - How to Create Instances using ASMD; Video][CAS.VideoInstances]
 
 [REL]: https://github.com/mpostol/ASMD/releases
 [boiler]: https://commsvr.gitbook.io/ooi/reactive-communication/referenceapplication/simulator.boiler#informal-model-of-boiler
 [ADI]: https://commsvr.gitbook.io/ooi/semantic-data-processing/informationmodelsdevelopment/companionspecificationinformationmodelfforanalyzers
 [IMD]: https://commsvr.gitbook.io/ooi/semantic-data-processing/informationmodelsdevelopment
 [ADI]:https://opcfoundation.org/developer-tools/specifications-opc-ua-information-models/opc-unified-architecture-for-analyzer-devices-adi/
+[CAS.VideoInstances]:https://youtu.be/LvGHl-hRwZw
