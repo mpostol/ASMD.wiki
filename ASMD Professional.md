@@ -30,7 +30,7 @@ The Address Space Model Designer Professional allows designers to import the who
 
 ## Export
 
-Address Space Model Designer makes the OPC UA Information Model authoring of the help documentation just one click operation. The export feature creates documentation for any node in the model. It is possible to save documentation as:
+Address Space Model Designer makes the OPC UA Information Model authoring of the help documentation just one click operation. The export feature creates documentation for any node in the model. It is possible to save documentation as: MAML, MS Word
 
 ![Figure 2:Exported Model Documentation](https://github.com/mpostol/ASMD/wiki/_Media/ExportedModelDocumentation.jpg)
 
